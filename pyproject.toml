@@ -51,17 +51,17 @@ develop = [
     "ty",
     "uv",
     "wheel",
-    "airflow-config>=1.12,<1.13",
+    "airflow-config>=1.12,<1.14",
     "airflow-pydantic>=1.7.0,<1.8",
     "nomad-pydantic>=0.2.0,<0.3",
 ]
 airflow = [
-    "apache-airflow>=2.9,<3",
+    "apache-airflow>=2.9,<4",
     "apache-airflow-providers-ssh",
     "apache-airflow-providers-standard",
 ]
 airflow3 = [
-    "apache-airflow>=3,<3.4",
+    "apache-airflow>=3,<3.5",
     "apache-airflow-providers-ssh",
     "apache-airflow-providers-standard",
 ]
