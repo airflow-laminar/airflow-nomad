@@ -29,7 +29,7 @@ classifiers = [
 ]
 
 dependencies = [
-    "airflow-ha>=1.6.5,<1.7",
+    "airflow-ha>=1.6.5,<1.8",
     "airflow-pydantic>=1.7.0,<1.9",
     "nomad-pydantic>=0.2.0,<0.3",
 ]
