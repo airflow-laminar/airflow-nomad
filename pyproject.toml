@@ -30,7 +30,7 @@ classifiers = [
 
 dependencies = [
     "airflow-ha>=1.6.5,<1.7",
-    "airflow-pydantic>=1.7.0,<1.8",
+    "airflow-pydantic>=1.7.0,<1.9",
     "nomad-pydantic>=0.2.0,<0.3",
 ]
 
@@ -52,7 +52,7 @@ develop = [
     "uv",
     "wheel",
     "airflow-config>=1.12,<1.14",
-    "airflow-pydantic>=1.7.0,<1.8",
+    "airflow-pydantic>=1.7.0,<1.9",
     "nomad-pydantic>=0.2.0,<0.3",
 ]
 airflow = [
